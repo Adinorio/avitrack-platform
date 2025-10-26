@@ -53,6 +53,9 @@ dist/
 dist-ssr/
 *.local
 
+# Duplicate frontend folder (old/mistake)
+backend/frontend/
+
 # IDEs
 .vscode/
 .idea/
