@@ -1,9 +1,14 @@
+# ==============================================================================
+# AVITRACK - Git Ignore File
+# ==============================================================================
+
 # Python
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
 .Python
+*.pth
 env/
 venv/
 ENV/
@@ -28,7 +33,6 @@ wheels/
 local_settings.py
 db.sqlite3
 db.sqlite3-journal
-/media
 /staticfiles
 
 # Environment variables
@@ -71,11 +75,6 @@ htmlcov/
 models/
 runs/
 
-# Media files
-media/
-uploads/
-backups/
-
 # Database
 *.db
 *.sqlite
@@ -92,3 +91,19 @@ logs/
 # OS files
 Thumbs.db
 desktop.ini
+
+# ==============================================================================
+# Media Files (Folder Structure Tracked, Content Ignored)
+# ==============================================================================
+# Ignore media file contents but keep .gitkeep files and README
+backend/media/**/*
+!backend/media/
+!backend/media/*/
+!backend/media/.gitkeep
+!backend/media/README.md
+!backend/media/**/.gitkeep
+
+# Allow documentation
+# docs/ is NOT ignored - all documentation is tracked in git
+
+# ==============================================================================
