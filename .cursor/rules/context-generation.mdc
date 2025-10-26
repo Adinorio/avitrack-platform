@@ -1,0 +1,67 @@
+---
+alwaysApply: true
+---
+
+# AVITRACK - Always Apply These Rules
+
+## MANDATORY Context Files
+When working with this repository, ALWAYS load and apply:
+- `AVITRACK_AI_GUIDE.md` - Complete project guidelines and best practices
+
+## Core Principles
+
+### 1. Internationalization (i18n)
+- **NEVER** hardcode English text in components
+- **ALWAYS** use Vue i18n: `$t('key')` or `t('key')`
+- **ALWAYS** add translations to all 3 locale files (en.json, tl.json, es.json)
+
+### 2. Theme Support
+- **ALWAYS** use CSS variables for colors
+- **ALWAYS** support both light and dark modes
+- Available variables: `--color-text`, `--color-background`, `--color-surface`, etc.
+- See `frontend/src/assets/main.css` for all variables
+
+### 3. Mobile-First Design
+- **ALWAYS** design for mobile first
+- Breakpoint: 768px
+- Desktop: Sidebar layout
+- Mobile: Bottom navbar + drawer
+
+### 4. Notification System
+- **ALWAYS** use `useNotificationStore()` for toasts
+- **NEVER** use `ElMessage` directly
+- Methods: `notification.success()`, `notification.error()`, `notification.warning()`, `notification.info()`
+
+### 5. Error Handling
+- **ALWAYS** use `ErrorMessages` constants from `@/constants/errors`
+- **NEVER** hardcode error strings
+
+### 6. Component Architecture
+```
+stores/          # Pinia stores
+components/       # UI components
+views/           # Page components
+services/         # API services
+i18n/locales/    # Translations
+constants/       # Constants
+```
+
+## For Every Code Change
+
+1. Check if text needs translation → Add to i18n files
+2. Check if theme-aware → Use CSS variables
+3. Check if mobile-ready → Test at 768px
+4. Check if reusable → Use common components
+5. Check notifications → Use notification store
+6. Check errors → Use error constants
+
+## File Locations
+
+- **Translations**: `frontend/src/i18n/locales/` (en.json, tl.json, es.json)
+- **Theme variables**: `frontend/src/assets/main.css`
+- **Notification store**: `frontend/src/stores/notification.ts`
+- **Error constants**: `frontend/src/constants/errors.ts`
+- **Skeleton components**: `frontend/src/components/common/`
+
+See `AVITRACK_AI_GUIDE.md` for complete documentation.
+
