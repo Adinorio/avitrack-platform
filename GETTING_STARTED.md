@@ -1,24 +1,24 @@
-# Getting Started with AVICAST MVP
+# Getting Started with AVITRACK
 
 > **New Project Created**: January 2025  
-> **Location**: `C:\Users\LAPIS\Documents\Github\avicast-mvp`
+> **Location**: `C:\Users\LAPIS\Documents\Github\avitrack`
 
 ---
 
 ## 🎉 Welcome to Your New Project!
 
-You now have a fresh **AVICAST MVP** project setup with a clean architecture for Django + Vue.js + PostgreSQL development.
+You now have a fresh **AVITRACK** project setup with a clean architecture for Django + Vue.js + PostgreSQL development.
 
 ---
 
 ## 📁 Current Project Structure
 
 ```
-avicast-mvp/
+avitrack/
 ├── backend/           # Django backend (to be created)
 ├── frontend/          # Vue.js frontend (to be created)
 ├── docs/              # Documentation
-│   └── AVICAST_MVP_IMPLEMENTATION_PLAN.md
+│   └── AVITRACK_IMPLEMENTATION_PLAN.md
 ├── scripts/           # Utility scripts
 ├── .gitignore         # Git ignore rules
 ├── README.md          # Project overview
@@ -33,7 +33,7 @@ avicast-mvp/
 
 ```bash
 cd backend/
-django-admin startproject avicast .
+django-admin startproject avitrack .
 python manage.py startapp users
 python manage.py startapp fauna
 python manage.py startapp locations
@@ -67,7 +67,7 @@ You can reference the existing `platform-avicast` project for:
 ## 📚 Reference Documentation
 
 Your MVP implementation plan is ready at:
-- **Location**: `docs/AVICAST_MVP_IMPLEMENTATION_PLAN.md`
+- **Location**: `docs/AVITRACK_IMPLEMENTATION_PLAN.md`
 - **Length**: Complete 16-week roadmap
 - **Includes**: Code examples, architecture patterns, implementation details
 
@@ -84,7 +84,7 @@ Your MVP implementation plan is ready at:
    venv\Scripts\activate
    pip install django djangorestframework django-cors-headers
    pip freeze > requirements.txt
-   django-admin startproject avicast .
+   django-admin startproject avitrack .
    ```
 
 2. **Initialize Vue.js Frontend**
@@ -103,7 +103,7 @@ Your MVP implementation plan is ready at:
 
 ### **Phase 2: Core Features (Weeks 2-4)**
 
-Follow the implementation plan in `docs/AVICAST_MVP_IMPLEMENTATION_PLAN.md`:
+Follow the implementation plan in `docs/AVITRACK_MVP_IMPLEMENTATION_PLAN.md`:
 - Section 2.1: User Authentication
 - Section 2.2: User Management
 
@@ -119,8 +119,8 @@ Follow the implementation plan in `docs/AVICAST_MVP_IMPLEMENTATION_PLAN.md`:
 
 ### **Project References**
 - **Original Project**: `../platform-avicast/` (reference only)
-- **Documentation**: `docs/AVICAST_MVP_IMPLEMENTATION_PLAN.md`
-- **System Docs**: `../platform-avicast/docs/AVICAST_COMPLETE_SYSTEM_DOCUMENTATION.md`
+- **Documentation**: `docs/AVITRACK_MVP_IMPLEMENTATION_PLAN.md`
+- **System Docs**: `../platform-avicast/docs/AVITRACK_COMPLETE_SYSTEM_DOCUMENTATION.md`
 
 ---
 
@@ -131,7 +131,7 @@ Follow the implementation plan in `docs/AVICAST_MVP_IMPLEMENTATION_PLAN.md`:
 - ❌ Monolithic structure
 - ❌ Tightly coupled frontend/backend
 
-### **New MVP** (`avicast-mvp`)
+### **New MVP** (`avitrack`)
 - ✅ Separate Vue.js frontend
 - ✅ API-first architecture
 - ✅ Modern component-based UI
@@ -166,7 +166,7 @@ Follow the implementation plan in `docs/AVICAST_MVP_IMPLEMENTATION_PLAN.md`:
 ## 📝 Initial Git Setup
 
 ```bash
-cd C:\Users\LAPIS\Documents\Github\avicast-mvp
+cd C:\Users\LAPIS\Documents\Github\avitrack
 git add .
 git commit -m "Initial project setup"
 git branch -M main
@@ -208,7 +208,7 @@ git branch -M main
 4. What are the biggest pain points to fix?
 
 ### **Reference Materials**
-- Check `docs/AVICAST_MVP_IMPLEMENTATION_PLAN.md` for detailed implementation
+- Check `docs/AVITRACK_MVP_IMPLEMENTATION_PLAN.md` for detailed implementation
 - Review original project at `../platform-avicast/` for business logic
 - Study documentation in `../platform-avicast/docs/`
 
@@ -231,3 +231,4 @@ git branch -M main
 **Happy Coding! 🚀**
 
 Next: Choose Option 1, 2, or 3 from the "Next Steps" section above.
+

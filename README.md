@@ -1,4 +1,4 @@
-# AVICAST MVP - Biodiversity CRM System
+# AVITRACK - Biodiversity CRM System
 
 > **Modern Biodiversity Management Platform**: Django + Vue.js + PostgreSQL
 
@@ -6,13 +6,13 @@
 
 ## 🎯 Project Overview
 
-AVICAST MVP is a comprehensive biodiversity CRM system that transforms traditional wildlife data management (spreadsheets, paper records) into a **modern, efficient digital platform** for researchers and conservationists.
+AVITRACK is a comprehensive biodiversity CRM system that transforms traditional wildlife data management (spreadsheets, paper records) into a **modern, efficient digital platform** for researchers and conservationists.
 
 ### **Core Problem Solved**
 - ❌ **Traditional**: Spreadsheets, paper records, fragmented databases
 - ❌ **Chaotic Data Storage**: Unorganized species records across systems
 - ❌ **Research Bottlenecks**: Scientists struggling with data access
-- ✅ **AVICAST Solution**: Centralized database, modern interfaces, real-time analytics
+- ✅ **AVITRACK Solution**: Centralized database, modern interfaces, real-time analytics
 
 ---
 
@@ -41,7 +41,7 @@ AVICAST MVP is a comprehensive biodiversity CRM system that transforms tradition
 ## 📁 Project Structure
 
 ```
-avicast-mvp/
+avitrack/
 ├── backend/           # Django API backend
 ├── frontend/          # Vue.js frontend application
 ├── docs/              # Documentation
@@ -122,7 +122,7 @@ npm run dev
 
 **Super Admin**:
 - Employee ID: `010101`
-- Password: `Avicast123`
+- Password: `Avitrack123`
 
 ⚠️ **Change password on first login!**
 
@@ -130,9 +130,9 @@ npm run dev
 
 ## 📚 Documentation
 
-- **[MVP Implementation Plan](docs/AVICAST_MVP_IMPLEMENTATION_PLAN.md)**: Complete development roadmap
-- **[System Documentation](docs/AVICAST_COMPLETE_SYSTEM_DOCUMENTATION.md)**: Architecture and features
-- **[Additional Details](docs/AVICAST_ADDITIONAL_DETAILS.md)**: Sub-features and workflows
+- **[MVP Implementation Plan](docs/AVITRACK_MVP_IMPLEMENTATION_PLAN.md)**: Complete development roadmap
+- **[System Documentation](docs/AVITRACK_COMPLETE_SYSTEM_DOCUMENTATION.md)**: Architecture and features
+- **[Additional Details](docs/AVITRACK_ADDITIONAL_DETAILS.md)**: Sub-features and workflows
 
 ---
 
@@ -155,7 +155,7 @@ Create `.env` file in `backend/`:
 ```env
 SECRET_KEY=your-secret-key
 DEBUG=True
-DATABASE_URL=postgresql://user:password@localhost/avicast
+DATABASE_URL=postgresql://user:password@localhost/avitrack
 JWT_SECRET_KEY=your-jwt-secret
 ```
 
@@ -195,7 +195,7 @@ JWT_SECRET_KEY=your-jwt-secret
 
 ## 📝 License
 
-Copyright © 2025 AVICAST Project
+Copyright © 2025 AVITRACK Project
 
 ---
 
@@ -203,9 +203,10 @@ Copyright © 2025 AVICAST Project
 
 For questions or issues:
 - Check documentation in `docs/` folder
-- Review [MVP Implementation Plan](docs/AVICAST_MVP_IMPLEMENTATION_PLAN.md)
+- Review [MVP Implementation Plan](docs/AVITRACK_MVP_IMPLEMENTATION_PLAN.md)
 - Open an issue on GitHub
 
 ---
 
 **Built with ❤️ for biodiversity conservation**
+
