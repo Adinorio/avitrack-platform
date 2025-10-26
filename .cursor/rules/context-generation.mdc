@@ -65,3 +65,58 @@ constants/       # Constants
 
 See `AVITRACK_AI_GUIDE.md` for complete documentation.
 
+## Git Commit Strategy
+
+### Conventional Commits with Logical Grouping
+
+**ALWAYS** group related changes into separate commits using conventional commit format:
+
+1. **Analyze Changes**: Review all modified files
+2. **Group by Purpose**: Separate files into logical groups (i18n, theme, features, docs, config, etc.)
+3. **Multiple Commits**: Commit each group separately
+4. **Conventional Format**: Use `<type>: <description>`
+
+### Commit Types:
+- `feat:` - New features (UI components, functionality)
+- `fix:` - Bug fixes
+- `docs:` - Documentation changes
+- `chore:` - Configuration, tooling, infrastructure
+- `refactor:` - Code restructuring
+- `style:` - Formatting, style changes
+- `test:` - Test additions/changes
+
+### Examples:
+```bash
+# ❌ BAD: One giant commit
+git commit -m "Update everything"
+
+# ✅ GOOD: Logical grouping
+git commit -m "feat: add species management UI components"
+git commit -m "docs: update architecture documentation"  
+git commit -m "chore: configure media file handling"
+```
+
+### Process:
+1. Identify all modified files
+2. Group by logical relationship (i18n, theme, components, etc.)
+3. Commit each group with descriptive message
+4. Repeat until all changes are committed
+
+**Example Workflow**:
+```bash
+# Check what changed
+git status
+
+# Group 1: Theme changes
+git add frontend/src/assets/main.css
+git commit -m "style: update theme colors for light/dark modes"
+
+# Group 2: Component changes  
+git add frontend/src/components/
+git commit -m "feat: implement responsive navigation components"
+
+# Group 3: Documentation
+git add docs/
+git commit -m "docs: add implementation guides"
+```
+
