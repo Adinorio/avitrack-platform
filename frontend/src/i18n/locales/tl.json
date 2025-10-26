@@ -1,0 +1,70 @@
+{
+  "common": {
+    "app_name": "AVITRACK",
+    "loading": "Naglo-load...",
+    "error": "Error",
+    "success": "Tagumpay",
+    "save": "I-save",
+    "cancel": "Ikansela",
+    "delete": "Tanggalin",
+    "edit": "I-edit",
+    "add": "Magdagdag",
+    "search": "Maghanap",
+    "filter": "I-filter",
+    "logout": "Mag-logout",
+    "login": "Mag-login",
+    "coming_soon": "Malapit na"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "species": "Mga Uri",
+    "sites": "Mga Lugar",
+    "census": "Sensus",
+    "images": "Mga Larawan",
+    "analytics": "Analytics",
+    "menu": "Menu"
+  },
+  "auth": {
+    "subtitle": "Biodiversity CRM System",
+    "employee_id": "Employee ID",
+    "password": "Password",
+    "login_success": "Matagumpay ang pag-login!",
+    "login_failed": "Nabigo ang pag-login",
+    "invalid_credentials": "Hindi wasto ang credentials",
+    "please_enter_both": "Mangyaring i-enter ang parehong Employee ID at Password"
+  },
+  "dashboard": {
+    "welcome": "Maligayang pagdating sa AVITRACK",
+    "description": "Biodiversity CRM System para sa Monitoring at Analysis",
+    "total_species": "Kabuuang Uri",
+    "active_sites": "Aktibong Lugar",
+    "recent_census": "Kamakailang Sensus",
+    "processed_images": "Naprosesong mga Larawan"
+  },
+  "theme": {
+    "light_mode": "Light Mode",
+    "dark_mode": "Dark Mode",
+    "switch_to_light": "Lumipat sa Light Mode",
+    "switch_to_dark": "Lumipat sa Dark Mode"
+  },
+  "preferences": {
+    "profile": "Profile",
+    "settings": "Mga Setting",
+    "toggle_sidebar": "I-toggle ang Sidebar",
+    "expand_sidebar": "Palawakin ang Sidebar",
+    "collapse_sidebar": "I-collapse ang Sidebar"
+  },
+  "coming_soon": {
+    "species_title": "Species Management",
+    "species_description": "Ipapakita ng pahinang ito ang datos ng species at mga feature sa pamamahala.",
+    "sites_title": "Sites Management",
+    "sites_description": "Ipapakita ng pahinang ito ang mga lokasyon at feature sa pamamahala.",
+    "census_title": "Sensus Data",
+    "census_description": "Ipapakita ng pahinang ito ang datos at rekord ng sensus.",
+    "images_title": "Image Processing",
+    "images_description": "Ipapakita ng pahinang ito ang mga na-upload na larawan at resulta ng AI processing.",
+    "analytics_title": "Analytics & Reports",
+    "analytics_description": "Ipapakita ng pahinang ito ang mga chart at report ng analytics."
+  }
+}
+

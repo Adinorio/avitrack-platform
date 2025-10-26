@@ -1,0 +1,70 @@
+{
+  "common": {
+    "app_name": "AVITRACK",
+    "loading": "Cargando...",
+    "error": "Error",
+    "success": "Éxito",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "add": "Agregar",
+    "search": "Buscar",
+    "filter": "Filtrar",
+    "logout": "Cerrar sesión",
+    "login": "Iniciar sesión",
+    "coming_soon": "Próximamente"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "species": "Especies",
+    "sites": "Sitios",
+    "census": "Censo",
+    "images": "Imágenes",
+    "analytics": "Analíticas",
+    "menu": "Menú"
+  },
+  "auth": {
+    "subtitle": "Sistema CRM de Biodiversidad",
+    "employee_id": "ID de Empleado",
+    "password": "Contraseña",
+    "login_success": "¡Inicio de sesión exitoso!",
+    "login_failed": "Fallo en el inicio de sesión",
+    "invalid_credentials": "Credenciales inválidas",
+    "please_enter_both": "Por favor ingrese tanto el ID de Empleado como la Contraseña"
+  },
+  "dashboard": {
+    "welcome": "Bienvenido a AVITRACK",
+    "description": "Sistema CRM de Biodiversidad para Monitoreo y Análisis",
+    "total_species": "Especies Totales",
+    "active_sites": "Sitios Activos",
+    "recent_census": "Censo Reciente",
+    "processed_images": "Imágenes Procesadas"
+  },
+  "theme": {
+    "light_mode": "Modo Claro",
+    "dark_mode": "Modo Oscuro",
+    "switch_to_light": "Cambiar a Modo Claro",
+    "switch_to_dark": "Cambiar a Modo Oscuro"
+  },
+  "preferences": {
+    "profile": "Perfil",
+    "settings": "Configuración",
+    "toggle_sidebar": "Alternar Barra Lateral",
+    "expand_sidebar": "Expandir Barra Lateral",
+    "collapse_sidebar": "Contraer Barra Lateral"
+  },
+  "coming_soon": {
+    "species_title": "Gestión de Especies",
+    "species_description": "Esta página mostrará datos de especies y características de gestión.",
+    "sites_title": "Gestión de Sitios",
+    "sites_description": "Esta página mostrará sitios de ubicación y características de gestión.",
+    "census_title": "Datos del Censo",
+    "census_description": "Esta página mostrará datos y registros del censo.",
+    "images_title": "Procesamiento de Imágenes",
+    "images_description": "Esta página mostrará imágenes cargadas y resultados de procesamiento AI.",
+    "analytics_title": "Analíticas e Informes",
+    "analytics_description": "Esta página mostrará gráficos e informes de analíticas."
+  }
+}
+

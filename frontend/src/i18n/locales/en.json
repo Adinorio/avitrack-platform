@@ -1,0 +1,70 @@
+{
+  "common": {
+    "app_name": "AVITRACK",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "search": "Search",
+    "filter": "Filter",
+    "logout": "Logout",
+    "login": "Login",
+    "coming_soon": "Coming Soon"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "species": "Species",
+    "sites": "Sites",
+    "census": "Census",
+    "images": "Images",
+    "analytics": "Analytics",
+    "menu": "Menu"
+  },
+  "auth": {
+    "subtitle": "Biodiversity CRM System",
+    "employee_id": "Employee ID",
+    "password": "Password",
+    "login_success": "Login successful!",
+    "login_failed": "Login failed",
+    "invalid_credentials": "Invalid credentials",
+    "please_enter_both": "Please enter both Employee ID and Password"
+  },
+  "dashboard": {
+    "welcome": "Welcome to AVITRACK",
+    "description": "Biodiversity CRM System for Monitoring and Analysis",
+    "total_species": "Total Species",
+    "active_sites": "Active Sites",
+    "recent_census": "Recent Census",
+    "processed_images": "Processed Images"
+  },
+  "theme": {
+    "light_mode": "Light Mode",
+    "dark_mode": "Dark Mode",
+    "switch_to_light": "Switch to Light Mode",
+    "switch_to_dark": "Switch to Dark Mode"
+  },
+  "preferences": {
+    "profile": "Profile",
+    "settings": "Settings",
+    "toggle_sidebar": "Toggle Sidebar",
+    "expand_sidebar": "Expand Sidebar",
+    "collapse_sidebar": "Collapse Sidebar"
+  },
+  "coming_soon": {
+    "species_title": "Species Management",
+    "species_description": "This page will show species data and management features.",
+    "sites_title": "Sites Management",
+    "sites_description": "This page will show location sites and management features.",
+    "census_title": "Census Data",
+    "census_description": "This page will show census data and records.",
+    "images_title": "Image Processing",
+    "images_description": "This page will show uploaded images and AI processing results.",
+    "analytics_title": "Analytics & Reports",
+    "analytics_description": "This page will show analytics charts and reports."
+  }
+}
+
