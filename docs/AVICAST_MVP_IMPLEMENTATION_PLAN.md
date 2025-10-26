@@ -1,8 +1,8 @@
-# AVICAST MVP Implementation Plan: Django + Vue.js + PostgreSQL Stack
+# AVITRACK MVP Implementation Plan: Django + Vue.js + PostgreSQL Stack
 
 ## Executive Summary
 
-AVICAST's transformation from traditional biodiversity management (spreadsheets, paper records) to a modern CRM requires rebuilding on a **Django + Vue.js + PostgreSQL** technology stack. This MVP plan outlines the systematic approach to replacing chaotic data management with **centralized databases**, **intuitive interfaces**, and **real-time analytics** for researchers and conservationists.
+AVITRACK's transformation from traditional biodiversity management (spreadsheets, paper records) to a modern CRM requires rebuilding on a **Django + Vue.js + PostgreSQL** technology stack. This MVP plan outlines the systematic approach to replacing chaotic data management with **centralized databases**, **intuitive interfaces**, and **real-time analytics** for researchers and conservationists.
 
 ---
 
@@ -543,10 +543,10 @@ python manage.py makemigrations
 python manage.py migrate
 
 # Create backup
-pg_dump -U postgres avicast > backup.sql
+pg_dump -U postgres avitrack > backup.sql
 
 # Restore backup
-psql -U postgres avicast < backup.sql
+psql -U postgres avitrack < backup.sql
 ```
 
 ---
@@ -595,7 +595,7 @@ psql -U postgres avicast < backup.sql
 
 ## Conclusion
 
-The **Django + Vue.js + PostgreSQL** MVP transforms AVICAST from traditional chaotic methods into a **modern, efficient biodiversity CRM**. This 16-week implementation roadmap delivers:
+The **Django + Vue.js + PostgreSQL** MVP transforms AVITRACK from traditional chaotic methods into a **modern, efficient biodiversity CRM**. This 16-week implementation roadmap delivers:
 
 ✅ **Phase 1**: Core authentication and user management (4 weeks)  
 ✅ **Phase 2**: Species and site management modules (4 weeks)  
