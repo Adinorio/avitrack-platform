@@ -20,25 +20,54 @@ interface PreferencesResponse {
 }
 
 export const useUserPreferencesStore = defineStore('userPreferences', () => {
+  // Load initial theme from localStorage
+  const getSavedTheme = (): 'light' | 'dark' => {
+    if (typeof window !== 'undefined' && window.localStorage) {
+      const savedTheme = localStorage.getItem('theme');
+      return (savedTheme === 'dark' || savedTheme === 'light') ? savedTheme : 'light';
+    }
+    return 'light';
+  };
+
+  // Auto-detect user's timezone from browser/system
+  const getDetectedTimezone = (): string => {
+    if (typeof window !== 'undefined' && window.Intl) {
+      try {
+        const detectedTZ = Intl.DateTimeFormat().resolvedOptions().timeZone;
+        console.log('🌍 Auto-detected timezone:', detectedTZ);
+        return detectedTZ;
+      } catch (error) {
+        console.warn('Failed to detect timezone, using fallback');
+      }
+    }
+    return 'Asia/Manila'; // Fallback for SSR or if detection fails
+  };
+
+  // Sync theme with DOM
+  const applyTheme = (theme: 'light' | 'dark') => {
+    if (typeof window !== 'undefined') {
+      const htmlElement = document.documentElement;
+      htmlElement.classList.remove('light', 'dark');
+      htmlElement.classList.add(theme);
+      localStorage.setItem('theme', theme);
+    }
+  };
+
+  // Initialize theme immediately
+  const initialTheme = getSavedTheme();
+  applyTheme(initialTheme);
+
   // State
   const preferences = ref<UserPreferences>({
-    theme: 'light',
+    theme: initialTheme,
     language: 'en',
     sidebar_collapsed: true,
     items_per_page: 25,
-    timezone: 'Asia/Manila',
+    timezone: getDetectedTimezone(),
   });
 
   const loading = ref(false);
   const error = ref<string | null>(null);
-
-  // Sync theme with DOM
-  const applyTheme = (theme: 'light' | 'dark') => {
-    const htmlElement = document.documentElement;
-    htmlElement.classList.remove('light', 'dark');
-    htmlElement.classList.add(theme);
-    localStorage.setItem('theme', theme);
-  };
 
   // Watch for theme changes and apply
   watch(
