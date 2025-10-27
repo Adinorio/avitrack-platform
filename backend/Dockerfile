@@ -23,6 +23,9 @@ RUN pip install -r requirements.txt
 # Copy project
 COPY . .
 
+# Create logs and media directories
+RUN mkdir -p logs media/images media/uploads media/processed
+
 # Create non-root user
 RUN useradd --create-home --shell /bin/bash app \
     && chown -R app:app /app

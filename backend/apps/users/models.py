@@ -84,6 +84,7 @@ class User(AbstractBaseUser):
     REQUIRED_FIELDS = ['first_name', 'last_name']
     
     class Meta:
+        app_label = 'users'
         db_table = 'users_user'
         verbose_name = 'User'
         verbose_name_plural = 'Users'
@@ -140,6 +141,7 @@ class UserPreferences(models.Model):
     updated_at = models.DateTimeField(auto_now=True)
     
     class Meta:
+        app_label = 'users'
         db_table = 'users_preferences'
         verbose_name = 'User Preferences'
         verbose_name_plural = 'User Preferences'
@@ -168,6 +170,7 @@ class UserActivity(models.Model):
     created_at = models.DateTimeField(auto_now_add=True)
     
     class Meta:
+        app_label = 'users'
         db_table = 'users_activity'
         verbose_name = 'User Activity'
         verbose_name_plural = 'User Activities'

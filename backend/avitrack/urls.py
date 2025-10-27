@@ -9,7 +9,7 @@ from django.conf.urls.static import static
 urlpatterns = [
     path('admin/', admin.site.urls),
     # API v1
-    path('api/v1/users/', include('users.urls')),
+    path('api/v1/users/', include('apps.users.urls')),
 ]
 
 # Serve media files in development

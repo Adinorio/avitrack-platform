@@ -1,10 +1,13 @@
 import os
+import sys
 import django
 
-os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'avitrack.settings')
+# Setup Django
+os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'avitrack.settings.development')
 django.setup()
 
-from users.models import User
+# Import after Django setup
+from apps.users.models import User
 
 # Create superuser if it doesn't exist
 if not User.objects.filter(employee_id='010101').exists():
