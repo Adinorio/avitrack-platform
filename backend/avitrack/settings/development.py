@@ -34,13 +34,13 @@ INSTALLED_APPS = [
     'rest_framework',
     'rest_framework_simplejwt',
     'corsheaders',
-    # Local apps
-    'users',
-    'fauna',
-    'locations',
-    'image_processing',
-    'analytics',
-    'admin_system',
+    # Local apps - apps package
+    'apps.users',
+    'apps.fauna',
+    'apps.locations',
+    'apps.image_processing',
+    'apps.analytics',
+    'apps.admin_system',
 ]
 
 MIDDLEWARE = [
@@ -79,8 +79,12 @@ WSGI_APPLICATION = 'avitrack.wsgi.application'
 # https://docs.djangoproject.com/en/5.0/ref/settings/#databases
 DATABASES = {
     'default': {
-        'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': BASE_DIR / 'db.sqlite3',
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': os.getenv('DB_NAME', 'avitrack'),
+        'USER': os.getenv('DB_USER', 'avitrack_user'),
+        'PASSWORD': os.getenv('DB_PASSWORD', 'avitrack_password'),
+        'HOST': os.getenv('DB_HOST', 'db'),
+        'PORT': os.getenv('DB_PORT', '5432'),
     }
 }
 
